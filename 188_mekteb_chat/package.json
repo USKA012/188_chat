@@ -1,0 +1,16 @@
+{
+  "name": "mekteb-chat",
+  "version": "1.0.0",
+  "description": "Online chat application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["chat", "websocket", "online"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.13.0"
+  }
+}
